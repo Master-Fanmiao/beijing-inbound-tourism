@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fbf7ed">
+<title>谁在游北京？｜2015—2026 北京入境游数据新闻</title>
+<meta name="author" content="范淼">
+<meta name="description" content="北京入境游的客源数据，覆盖2015年至2025年全年和2026年前十个月。">
+<link rel="icon" href="assets/seal.svg">
+<link rel="stylesheet" href="css/story.css">
+<link rel="stylesheet" href="css/world.css">
+<script defer src="assets/vendor/d3.min.js"></script>
+<script defer src="assets/land.js"></script>
+<script defer src="js/records.js"></script>
+<script defer src="js/world.js"></script>
+<script defer src="js/story.js"></script>
+</head>
+<body>
+<a href="#history" class="skip">跳至数据正文</a>
+<header id="mast">
+ <div class="bar">
+  <a href="#home" class="brand"><img src="assets/seal.svg" alt="" width="38" height="38">京城来客</a>
+  <nav id="nav" aria-label="报道章节">
+   <a href="#home" aria-current="location">序章</a><a href="#history">客源数据</a><a href="#atlas">客源地图</a><a href="#shift">客源变迁</a><a href="#season">旅行时节</a><a href="#outlook">全年展望</a>
+  </nav>
+  <a href="#notes" class="source-link"><svg viewBox="0 0 24 24" width="17" height="18" aria-hidden="true"><path d="M4 3h11l5 5v13H4zM14.5 3v6H20M8 12h8m-8 4h6"/></svg>数据来源</a>
+  <button id="menu" aria-label="展开导航" aria-controls="nav" aria-expanded="false"><i></i><i></i></button>
+ </div><div id="progress"></div>
+</header>
+<main>
+<section id="home" aria-label="序章">
+ <div class="cover">
+  <img class="poster" src="assets/cover.png" alt="装饰插画，暖色霞光下的祈年殿、山脉与北京天际线" fetchpriority="high">
+  <div class="cover-copy">
+   <div class="pretitle"><span></span>数据新闻<i></i>2015 — 2026</div>
+   <h1>谁在游<span>北京</span>？</h1>
+   <p class="sub">北京入境旅游客源变迁与趋势展望</p>
+   <a href="#lead" class="read">开始阅读 <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v15M4 11l6 6 6-6"/></svg></a>
+  </div>
+  <a href="docs/cover-prompt.txt" target="_blank" rel="noopener" class="illust">封面插画 · AI 生成</a>
+ </div>
+ <div class="wrap intro" id="lead">
+  <div class="intro-number"><span>2026 年 1—10 月，北京接待入境游客</span><div><strong>597.92</strong> 万人次</div></div>
+  <div class="intro-text">
+   <p>截至2026年10月，距离年末还有两个月，北京接待的入境游客就已超过去年全年。与去年同期相比，多出的 <b>146.05 万人次</b>从哪里来？</p>
+   <p>2015 至 2024 年，在北京单独统计的 25 个外国客源国中，美国有九年排在首位。如今，谁超过了美国？</p>
+  </div>
+ </div>
+</section>
+<section class="wrap chap" id="history">
+ <div class="eyebrow">01 <i></i> 客源数据</div>
+ <h2>从骤降到回升，北京迎回远方来客</h2>
+ <div class="scrollstory">
+  <div id="steps">
+   <article class="step on"><div class="period">2015 — 2019</div><h3>每年约四百万人次</h3><p>2015 年，北京接待入境过夜游客近 420 万人次。接下来的四年里，数字有所起伏。2019 年，美国是月报单列的最大外国客源国，全年有 62.93 万人次来京。</p></article>
+   <article class="step"><div class="period">2020 — 2022</div><h3>骤然冷清的三年</h3><p>新冠疫情蔓延，跨境旅行受阻。<a href="https://www.mfa.gov.cn/web/wjbxw_673019/202003/t20200326_390074.shtml">2020 年 3 月底</a>，中国暂时限制部分外国人入境。那一年，北京入境过夜游客降至 34.10 万人次。到 2022 年，仅相当于 2019 年的 6.4%。</p></article>
+   <article class="step"><div class="period">2023 — 2026</div><h3>重新出发，统计范围也变了</h3><p><a href="https://www.ndcpa.gov.cn/jbkzzx/c100009/common/content/content_1750318065341353984.html">2023 年初</a>，入境集中隔离取消，国际航班逐步恢复。全年接待量回升到 116.84 万人次，仅为 2019 年的 31%。</p><p>2024 年起，统计范围扩大至一日游游客。北京当年接待入境游客 394.15 万人次，2025 年达到 548.04 万人次，增长 39.0%。</p></article>
+  </div>
+  <figure class="stuck graph">
+   <header><h3>北京接待入境游客量</h3><span class="note">2015—2025 全年，2026 年 1—10 月</span></header>
+   <div class="legend"><span><i class="stroke teal"></i>过夜游客</span><span><i class="stroke red"></i>含一日游游客</span><span><i class="hollow"></i>2026 年前十个月</span></div>
+   <div id="series"></div><div class="reading" id="lineOutput" aria-live="polite"></div>
+   <figcaption id="lineNote">2024 年起计入一日游，折线在此断开。2026 年仅显示 1—10 月实绩，空心点不与全年数据连线。</figcaption>
+  </figure>
+ </div>
+</section>
+<figure class="panorama photo" data-photo="forbidden-city.jpg"></figure>
+<section id="atlas" class="dark">
+ <div class="wrap chap">
+  <div class="eyebrow">02 <i></i> 客源地图</div>
+  <h2>世界各地，谁在来北京？</h2>
+  <p class="deck">2025 年，北京接待外国游客 455.70 万人次。2026 年前十个月，这一数字已经达到 513.14 万人次。在地图上切换年份，看看不同客源地的变化。</p>
+  <div id="world"></div>
+  <p class="mapnote">地图标出 25 个外国客源国。2026 年 1—10 月，来自这 25 个国家的游客共 401.81 万人次，占外国游客的 78.3%。未标出的国家不代表没有游客。</p>
+ </div>
+</section>
+<section id="shift" class="wrap chap">
+ <div class="eyebrow">03 <i></i> 客源变迁</div>
+ <h2>外国游客中，欧洲客源占比超过亚洲</h2>
+ <p class="deck">2025 年全年，北京接待的外国游客中，亚洲占 44.2%，欧洲占 34.3%。2026 年前十个月，欧洲以 42.4% 排在亚洲的 35.5% 之前。与上年同期相比，亚洲客流增长 13.7%，欧洲客流增长 64.7%。</p>
+ <figure class="graph">
+  <header><h3>外国游客从哪些大洲来？</h3><span class="note">占外国游客比重</span></header>
+  <div class="legend" id="regionsKey"></div><div id="composition"></div><div id="compOut" class="reading"></div>
+  <figcaption>2015—2025 年为全年，2026 年仅为 1—10 月。俄罗斯计入欧洲，港澳台不计入外国游客。2024 年起包含一日游。</figcaption>
+ </figure>
+ <div class="feature">
+  <figure class="photo" data-photo="tiantan.jpg"></figure>
+  <article><div class="eyebrow">聚焦 <i></i> 俄罗斯</div><h3>新增客流中，约三分之一来自俄罗斯</h3>
+  <p>2024 年，美国和俄罗斯全年分别有 35.27 万、29.32 万人次来京。2025 年，俄罗斯以 50.49 万人次跃居 25 个单列外国客源国首位。</p>
+  <p>2026 年前十个月，来自俄罗斯的游客比上年同期多出 <b>49.02 万人次</b>，相当于全市入境游客净增量的 <b>33.6%</b>。</p>
+  <p><a href="https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202509/t20250902_11700533.html">2025 年 9 月 15 日</a>起，中国对符合条件的俄罗斯普通护照持有人试行免签。这一安排后来<a href="https://www.mfa.gov.cn/zwbd_673032/wjzs/202609/t20260901_12013761.shtml">延长至 2027 年底</a>。仅凭游客人次，无法分辨免签、票价和航班供给各自带来了多少新增客流。</p></article>
+ </div>
+ <figure class="graph" id="rankFigure">
+  <header><h3>谁带来了更多游客？</h3><div id="rankMode" class="switch"><button aria-pressed="true">人次增减</button><button aria-pressed="false">游客总量</button><button aria-pressed="false">同比增幅</button></div></header>
+  <div class="rank-meta"><div class="legend" id="rankLegend"></div><label class="yearbox">统计期 <select id="rankYear" aria-label="客源国排名统计期"></select></label></div>
+  <div id="bars"></div><button class="more" id="more" aria-expanded="false" aria-controls="bars">查看全部 25 个客源国 ＋</button>
+  <figcaption id="rankNote"></figcaption>
+ </figure>
+ <div class="afterword"><p>2026 年前十个月，菲律宾游客同比增长 89.2%，净增 2.61 万人次。美国游客增幅为 29.5%，净增却达到 9.05 万人次。要看清谁在推动整体增长，还需看绝对增量。</p></div>
+</section>
+<div class="gallery wrap"><figure class="photo" data-photo="hutong.jpg"></figure><figure class="photo" data-photo="badaling.jpg"></figure></div>
+<section id="season" class="wrap chap">
+ <div class="eyebrow">04 <i></i> 旅行时节</div>
+ <h2>不同的远方，不同的旺季</h2>
+ <p class="deck">如果只看全市总量，2025 年最热闹的是十月。拆开看，美国游客来京的高峰在六月，新加坡和马来西亚则在十二月。客源结构的变化，也可能改变北京旅游的淡旺季。</p>
+ <figure class="graph">
+  <header><h3>各客源国的月度来京分布</h3><label class="yearbox">统计期 <select id="heatYear" aria-label="旅行时节统计期"></select></label></header>
+  <div class="heat-meta"><div class="legend"><span>期内占比</span><span>0%</span><i class="scale"></i><span>≥20%</span><span>◇ 单月最高</span></div><span id="heatPeriod"></span></div>
+  <div id="heat"></div><p class="reading" id="heatOut" aria-live="polite"></p>
+  <figcaption id="heatNote"></figcaption>
+ </figure>
+</section>
+<section id="outlook">
+ <div class="wrap chap">
+  <div class="eyebrow">05 <i></i> 全年展望</div>
+  <h2>今年有望突破 700 万人次吗？</h2>
+  <p class="deck">截至 2026 年 10 月，距离这一数字还差 102.08 万人次。2025 年最后两个月，北京接待了 96.17 万人次入境游客。今年同期只要增长约 6.15%，就能越过这条线。</p>
+  <div class="forecast">
+   <div><h3>2026 年全年情景估算</h3><div class="display"><output id="result" for="growth"></output> 万人次</div><div class="legend"><span><i class="swatch teal"></i>前十月实际</span><span><i class="swatch hatched"></i>年末两月估算</span></div>
+    <div id="forecastBar"></div><p id="judgment" aria-live="polite"></p>
+   </div>
+   <div class="sim"><label for="growth">11—12 月同比增速 <output id="rate"></output></label>
+    <input id="growth" type="range" min="-30" max="80" step="0.01" value="0">
+    <div class="limits"><span>−30%</span><span>+80%</span></div>
+    <div id="scenarios"><button>与去年持平</button><button>延续前十月增速</button><button>历史同期占比</button></div>
+    <p id="hypothesis"></p>
+   </div>
+  </div>
+  <details class="calc"><summary>预测怎么算，有多大把握？</summary>
+   <p>2024 与 2025 年，前十个月各占全年总量的 80.42% 和 82.45%。取两年比例的算术平均，用 2026 年前十个月实际值 5,979,211 人次除以这一比例，得到约 734.23 万人次。选择“历史同期占比”可查看这一估算。</p>
+   <p>用 2024 年的比例回推 2025 年，结果约为 561.90 万人次，比实际的 548.04 万人次高 2.53%。这只有一次检验，不能据此推断今年的误差。滑块上下限只供试算，并非置信区间。若年末航班、假期安排或客源结构变化，实际结果会有偏差。</p>
+  </details>
+ </div>
+</section>
+<div class="wrap ending">
+ <figure class="photo" data-photo="guomao.jpg"></figure>
+ <article><h2>下一程，谁会来？</h2><p>700 万是一个容易记住的数字。更值得追问的是，哪些人会在什么季节来。</p><p>来自欧洲的游客增多，六月和十二月又各有不同的客源高峰。对博物馆、酒店与街区而言，按月份安排多语种讲解和接待服务，或许比只看全年总量更有用。</p></article>
+</div>
+<section class="wrap" id="notes" aria-labelledby="sources-title">
+ <h2 id="sources-title">数据来源</h2>
+ <div class="source-table">
+  <table>
+   <thead><tr><th scope="col">数据内容</th><th scope="col">来源单位</th><th scope="col">网址</th></tr></thead>
+   <tbody>
+    <tr><td>入境旅游者情况（2015—2025 年全年、2026 年 1—10 月）</td><td>北京市文化和旅游局</td><td><a href="https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/">历年统计信息</a>　<a href="https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/rj/202412/t20241225_3973276.html">2026 年 10 月报</a></td></tr>
+    <tr><td>入境游客统计范围</td><td>北京市文化和旅游局</td><td><a href="https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/202507/P020250729573817391800.pdf#page=82">北京文化和旅游统计概览</a></td></tr>
+    <tr><td>世界海岸线与客源国坐标</td><td>Natural Earth、Google</td><td><a href="https://github.com/topojson/world-atlas">World Atlas</a>　<a href="https://developers.google.com/public-data/docs/canonical/countries_csv">Public Data</a></td></tr>
+   </tbody>
+  </table>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 范淼　·　京城来客</span><a href="#home">回到开篇 ↑</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Local coursework reports contain the student's identifier. Never publish these.
+submission/*
+!submission/01_北京入境旅游原始数据集.xlsx
+!submission/02_北京入境旅游清洗数据集.xlsx
+docs/GitHub发布指南.md
+__pycache__/
+*.pyc
+~$*
+.DS_Store
+Thumbs.db
+.env*
+

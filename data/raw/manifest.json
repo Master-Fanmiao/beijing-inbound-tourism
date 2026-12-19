@@ -1,0 +1,870 @@
+{
+  "catalogs": {
+    "2015": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2015/",
+      "file": "index-2015.html",
+      "captured": "2026-12-19T14:57:25+08:00",
+      "sha256": "e5039c77911db413acb3f0cc8c145b261266c1b069b5dc44a06b7dec9ca9f390"
+    },
+    "2016": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2016/",
+      "file": "index-2016.html",
+      "captured": "2026-12-19T14:57:34+08:00",
+      "sha256": "088361586ea8b75487515e7d03029bd47d9aa155c09c753e41ac3cdc74e884cf"
+    },
+    "2017": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2017/",
+      "file": "index-2017.html",
+      "captured": "2026-12-19T14:57:41+08:00",
+      "sha256": "2c97a230b89314201c67f3e214fdae9f1e6bb46e4309a82a4034139212a47b03"
+    },
+    "2018": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2018/",
+      "file": "index-2018.html",
+      "captured": "2026-12-19T14:57:49+08:00",
+      "sha256": "dfa5d82a337bc23878d28dcb3dc558c9d4d2b049a6dc6aacb95efaec68c59fd8"
+    },
+    "2019": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2019/",
+      "file": "index-2019.html",
+      "captured": "2026-12-19T14:57:57+08:00",
+      "sha256": "a3a2129de10f3326c0a716ba4ca8c4f68dc9a3101fb728dbd565b1dbbc40c763"
+    },
+    "2020": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2020/",
+      "file": "index-2020.html",
+      "captured": "2026-12-19T14:58:05+08:00",
+      "sha256": "62311c97010f68876b8262d8735baa8eaec33b770aaff66f097a1482e1d9ac40"
+    },
+    "2021": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2021/",
+      "file": "index-2021.html",
+      "captured": "2026-12-19T14:58:13+08:00",
+      "sha256": "51ff7582ee9501f57e970d8819eed6021835d2e8f4bfc367571b78c52d94b12b"
+    },
+    "2022": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2022/",
+      "file": "index-2022.html",
+      "captured": "2026-12-19T14:58:21+08:00",
+      "sha256": "c1443554dfa009db083d353a9e4fe61d029db5e4b9fd86d63bbaa84001666f8a"
+    },
+    "2023": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2023/",
+      "file": "index-2023.html",
+      "captured": "2026-12-19T14:58:29+08:00",
+      "sha256": "64a739dc12b854d4c392e61be75643c77fa7bd3c14f05481232225d83f46f427"
+    },
+    "2024": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2024/",
+      "file": "index-2024.html",
+      "captured": "2026-12-19T14:58:37+08:00",
+      "sha256": "1904e520998d1d8f225e70005875ee564ac93705a24c28f89f057f3d974d5701"
+    },
+    "2025": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2025/",
+      "file": "index-2025.html",
+      "captured": "2026-12-19T14:58:45+08:00",
+      "sha256": "1a8fc2ff2c0435cefe1c61343109ff9abf011ec3df07c2ddf933a1fb9e6bc0e6"
+    },
+    "2026": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/",
+      "file": "index-2026.html",
+      "captured": "2026-12-19T14:57:25+08:00",
+      "sha256": "f9146f42500a27c406aa10b0d8ea9bdca3eaccaa34b7770290c09f24ef3baf2a"
+    }
+  },
+  "reports": {
+    "2015-01/02": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2015/rj/201503/t20150317_1892355.html",
+      "file": "2015-01-02.html",
+      "captured": "2026-12-19T14:57:26+08:00",
+      "sha256": "67ea107749c7663d25ac2546b9a43410206a2b19f8eb400159787f1c7cc84137"
+    },
+    "2015-03": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2015/rj/201504/t20150416_1892356.html",
+      "file": "2015-03.html",
+      "captured": "2026-12-19T14:57:27+08:00",
+      "sha256": "688d9818047e7c9e8e42c613fb62b22cea9af95d21abddb869865049d846b9c0"
+    },
+    "2015-04": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2015/rj/201505/t20150515_1892357.html",
+      "file": "2015-04.html",
+      "captured": "2026-12-19T14:57:27+08:00",
+      "sha256": "0a1a96e7f4f7619db1d71424be956b64e5954c8dc71cb9a03324ad28fcfab217"
+    },
+    "2015-05": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2015/rj/201506/t20150612_1892358.html",
+      "file": "2015-05.html",
+      "captured": "2026-12-19T14:57:28+08:00",
+      "sha256": "64d856abbded608dce2a9234bf6212d1ca40f4b7d2bbd7af574445602f8e317c"
+    },
+    "2015-06": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2015/rj/201507/t20150715_1892359.html",
+      "file": "2015-06.html",
+      "captured": "2026-12-19T14:57:29+08:00",
+      "sha256": "196ea40a5517749d0340503416e635fd9dc06dc7edbd58e45c79bbca7b01467b"
+    },
+    "2015-07": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2015/rj/201508/t20150817_1892360.html",
+      "file": "2015-07.html",
+      "captured": "2026-12-19T14:57:30+08:00",
+      "sha256": "6e8d5202ca7d9132ed3c9722a0353502d1b2ebd7d3040686bc2f3a6dae8ff82b"
+    },
+    "2015-08": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2015/rj/201509/t20150916_1892361.html",
+      "file": "2015-08.html",
+      "captured": "2026-12-19T14:57:30+08:00",
+      "sha256": "abfa877f9ffdfee64ee1eda710dfcf32e6d6fe7cd81081ac2a9741bc49297c50"
+    },
+    "2015-09": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2015/rj/201510/t20151015_1892362.html",
+      "file": "2015-09.html",
+      "captured": "2026-12-19T14:57:31+08:00",
+      "sha256": "49dd4f7615db0ef28493942353c350a3d4ec1a29697bb8743541d32fcddb8392"
+    },
+    "2015-10": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2015/rj/201511/t20151119_1892363.html",
+      "file": "2015-10.html",
+      "captured": "2026-12-19T14:57:32+08:00",
+      "sha256": "1b56ab69b89b69f77a04b69e87e3f9620f53f7e7bb3de37bc90e31b311912168"
+    },
+    "2015-11": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2015/rj/201512/t20151221_1892364.html",
+      "file": "2015-11.html",
+      "captured": "2026-12-19T14:57:32+08:00",
+      "sha256": "7b1b38c1dfacd38fc8f69ee0a34737c6adffb1d53265adc1f631a69e396a9f6b"
+    },
+    "2015-12": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2015/rj/201601/t20160122_1892365.html",
+      "file": "2015-12.html",
+      "captured": "2026-12-19T14:57:33+08:00",
+      "sha256": "a9c7f0bd1b894f2953a23ce7f0b0193a5bf481a8c87e09a4abcb3a1c86304601"
+    },
+    "2016-01/02": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2016/rj/201603/t20160324_1892119.html",
+      "file": "2016-01-02.html",
+      "captured": "2026-12-19T14:57:34+08:00",
+      "sha256": "8b315b1da85f449b0d7d087b3f1d7b950d997f2d4c293d18a761b48fb1ae7c05"
+    },
+    "2016-03": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2016/rj/201605/t20160518_1892120.html",
+      "file": "2016-03.html",
+      "captured": "2026-12-19T14:57:35+08:00",
+      "sha256": "03db6b8e0fec4e4fb604759a2eb7c9a6cd85af72bf53a6b6ad87a255d806048b"
+    },
+    "2016-04": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2016/rj/201605/t20160518_1892121.html",
+      "file": "2016-04.html",
+      "captured": "2026-12-19T14:57:36+08:00",
+      "sha256": "e64b81d31fc327dbd3d5e762101a7fa508dfc5967cd23bd6aa626d9b077fd243"
+    },
+    "2016-05": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2016/rj/201606/t20160617_1892122.html",
+      "file": "2016-05.html",
+      "captured": "2026-12-19T14:57:36+08:00",
+      "sha256": "0ea4c2f51bfe6818512c92a99387d745dc6ffcc3c5ad20e86e51cb25cb7751e9"
+    },
+    "2016-06": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2016/rj/201607/t20160719_1892123.html",
+      "file": "2016-06.html",
+      "captured": "2026-12-19T14:57:37+08:00",
+      "sha256": "7ccff8e6cb2717fb36569c6d41e5fccab0dc31a3c5fb38f6a24f557dedeade32"
+    },
+    "2016-07": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2016/rj/201608/t20160818_1892124.html",
+      "file": "2016-07.html",
+      "captured": "2026-12-19T14:57:38+08:00",
+      "sha256": "e36246ad18523f9df69f4b78252ff3c9320590653c7cfd723f72207bfd86a2a3"
+    },
+    "2016-08": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2016/rj/201610/t20161008_1892125.html",
+      "file": "2016-08.html",
+      "captured": "2026-12-19T14:57:38+08:00",
+      "sha256": "5338d44b672baa6d24907409a5dbf59fae37da2d3f41efd4ce30bde70f1c1222"
+    },
+    "2016-09": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2016/rj/201610/t20161024_1892126.html",
+      "file": "2016-09.html",
+      "captured": "2026-12-19T14:57:39+08:00",
+      "sha256": "8acc3eb11ef9415f4461cc1af8dc86d3dd04d6bf1c514d299adb003cc4d2996a"
+    },
+    "2016-10": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2016/rj/201611/t20161123_1892127.html",
+      "file": "2016-10.html",
+      "captured": "2026-12-19T14:57:39+08:00",
+      "sha256": "ce508e727f6d839e16ce6a1505e2e217b4a9c08281b29500407b84a75d883323"
+    },
+    "2016-11": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2016/rj/201612/t20161222_1892128.html",
+      "file": "2016-11.html",
+      "captured": "2026-12-19T14:57:40+08:00",
+      "sha256": "5a3ca89645686fd4fb12c1dd5e2d312be948f5751813a93675a87fe2d620fb06"
+    },
+    "2016-12": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2016/rj/201701/t20170116_1892129.html",
+      "file": "2016-12.html",
+      "captured": "2026-12-19T14:57:41+08:00",
+      "sha256": "09e9230da5e9b7ad67abbc06f3b8ebdd500f3a4d43a60d51fcc23f544b6708f7"
+    },
+    "2017-01/02": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2017/rj/201704/t20170403_1891964.html",
+      "file": "2017-01-02.html",
+      "captured": "2026-12-19T14:57:42+08:00",
+      "sha256": "8c8dda06c84b4e7ae840e293a47e129778e2a20abdbcc498189ddbfad7309383"
+    },
+    "2017-03": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2017/rj/201705/t20170504_1891965.html",
+      "file": "2017-03.html",
+      "captured": "2026-12-19T14:57:43+08:00",
+      "sha256": "d469347870da6cfebff775f97860bfab601c3477d457e0607b8d172e17ecef25"
+    },
+    "2017-04": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2017/rj/201705/t20170517_1891966.html",
+      "file": "2017-04.html",
+      "captured": "2026-12-19T14:57:44+08:00",
+      "sha256": "2d6541a5d77219f870bf256df4270bed0d476f03e4391be9df490dbfd70be17d"
+    },
+    "2017-05": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2017/rj/201707/t20170710_1891967.html",
+      "file": "2017-05.html",
+      "captured": "2026-12-19T14:57:44+08:00",
+      "sha256": "f37f40414b5249e53e74c13e7473d520acdf0c9403105e266c82dc161aa440cd"
+    },
+    "2017-06": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2017/rj/201707/t20170718_1891968.html",
+      "file": "2017-06.html",
+      "captured": "2026-12-19T14:57:45+08:00",
+      "sha256": "5db28a38599ed6a502d861cb1bb17f43c1963836b524cb9a74fb2d8b0c710d26"
+    },
+    "2017-07": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2017/rj/201708/t20170822_1891969.html",
+      "file": "2017-07.html",
+      "captured": "2026-12-19T14:57:45+08:00",
+      "sha256": "c1b86d2bbd60ffe71b18006f0ddd99d68e39a456ac73b990f8aba8abf0bceb52"
+    },
+    "2017-08": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2017/rj/201709/t20170918_1891970.html",
+      "file": "2017-08.html",
+      "captured": "2026-12-19T14:57:46+08:00",
+      "sha256": "5e363fc04537225000106e64638d9c6287ffa2dcd1b116909bda0efabf66d227"
+    },
+    "2017-09": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2017/rj/201710/t20171031_1891971.html",
+      "file": "2017-09.html",
+      "captured": "2026-12-19T14:57:47+08:00",
+      "sha256": "e142d530ec90f74042f6278d4871282818a42e93e9cbb8467acaccf8f15b695f"
+    },
+    "2017-10": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2017/rj/201711/t20171117_1891972.html",
+      "file": "2017-10.html",
+      "captured": "2026-12-19T14:57:48+08:00",
+      "sha256": "1829dff396e106e31d4fa88e1093c968590916106e605a8ffd446f49e63d44aa"
+    },
+    "2017-11": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2017/rj/201712/t20171219_1891973.html",
+      "file": "2017-11.html",
+      "captured": "2026-12-19T14:57:48+08:00",
+      "sha256": "36712ab1d50ba3f27cde5a9aa6d885939d4dced03c4dba75d0d396e5c3ff236f"
+    },
+    "2017-12": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2017/rj/201802/t20180211_1891974.html",
+      "file": "2017-12.html",
+      "captured": "2026-12-19T14:57:49+08:00",
+      "sha256": "e5ec469fc75ed526751236799bb8cb3a0c2e5cec380706a899f8e59252c6c177"
+    },
+    "2018-01/02": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2018/rj/201804/t20180408_1891637.html",
+      "file": "2018-01-02.html",
+      "captured": "2026-12-19T14:57:50+08:00",
+      "sha256": "a9f302c40f27cd5c5b23f20335f3bc4dc123ae91c6102b07326a116e83176bb7"
+    },
+    "2018-03": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2018/rj/201804/t20180427_1891638.html",
+      "file": "2018-03.html",
+      "captured": "2026-12-19T14:57:51+08:00",
+      "sha256": "c6b1da893f2de47e282809fa6b212dc47b508bc86dc33e974a90ed9fa130abe8"
+    },
+    "2018-04": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2018/rj/201805/t20180522_1891639.html",
+      "file": "2018-04.html",
+      "captured": "2026-12-19T14:57:51+08:00",
+      "sha256": "9cc4eb1e3f3a74e266fdf2d3c61ddf3ea3d23e48c22eb899080be115d2ca104e"
+    },
+    "2018-05": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2018/rj/201806/t20180628_1891640.html",
+      "file": "2018-05.html",
+      "captured": "2026-12-19T14:57:52+08:00",
+      "sha256": "dd1fd84e1272706522b170b67d93fc4053ef8bc6275550b4a04b73f7418abdd7"
+    },
+    "2018-06": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2018/rj/201807/t20180731_1891641.html",
+      "file": "2018-06.html",
+      "captured": "2026-12-19T14:57:53+08:00",
+      "sha256": "f20324669d09528c855560bbfe4632e684055620ff176be20eeb150918b16bfa"
+    },
+    "2018-07": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2018/rj/201808/t20180815_1891642.html",
+      "file": "2018-07.html",
+      "captured": "2026-12-19T14:57:53+08:00",
+      "sha256": "1f154f95f565189c4d4911b11c790137084fa5ccfd141d53e558f0b9bebec39b"
+    },
+    "2018-08": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2018/rj/201810/t20181008_1891643.html",
+      "file": "2018-08.html",
+      "captured": "2026-12-19T14:57:54+08:00",
+      "sha256": "bae91392c061df874ca0f11620c4b079028fcdbadbaf3056a4f23141dce61960"
+    },
+    "2018-09": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2018/rj/201810/t20181023_1891644.html",
+      "file": "2018-09.html",
+      "captured": "2026-12-19T14:57:55+08:00",
+      "sha256": "e68fb0a17751809f1e6db7a623271ef07c7e169ade218d08dba67ed6cd83d8bc"
+    },
+    "2018-10": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2018/rj/201811/t20181121_1891645.html",
+      "file": "2018-10.html",
+      "captured": "2026-12-19T14:57:55+08:00",
+      "sha256": "ffb2067f957f5c74e9b80e815963943a20844ca00b2fe33b2e09f525b7665215"
+    },
+    "2018-11": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2018/rj/201812/t20181219_1891646.html",
+      "file": "2018-11.html",
+      "captured": "2026-12-19T14:57:56+08:00",
+      "sha256": "d7d5eac468c8a4533a742d85d08fc74aefca190eaca5fab790293ed59bd76c2d"
+    },
+    "2018-12": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2018/rj/201901/t20190125_1891647.html",
+      "file": "2018-12.html",
+      "captured": "2026-12-19T14:57:57+08:00",
+      "sha256": "8b47845db08b0e2fee736716205906c572b5ba9310ecb7f7e379a741f2661773"
+    },
+    "2019-01/02": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2019/rj/202003/t20200318_1887111.html",
+      "file": "2019-01-02.html",
+      "captured": "2026-12-19T14:57:58+08:00",
+      "sha256": "596d00894bd8381bddbb366b6909e0c30b01d528895a17c3296e12e5a5114ba0"
+    },
+    "2019-03": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2019/rj/202003/t20200318_1887112.html",
+      "file": "2019-03.html",
+      "captured": "2026-12-19T14:57:59+08:00",
+      "sha256": "c6ffa6e1589bb2c5857bdb07860bdef58c020b9dea08b3ac407bde0e5b15162a"
+    },
+    "2019-04": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2019/rj/202003/t20200318_1887113.html",
+      "file": "2019-04.html",
+      "captured": "2026-12-19T14:57:59+08:00",
+      "sha256": "39515fc49b541beacc6fc6d2ae425d49adaece2335bb479890864d84f675bc21"
+    },
+    "2019-05": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2019/rj/202003/t20200318_1887114.html",
+      "file": "2019-05.html",
+      "captured": "2026-12-19T14:58:00+08:00",
+      "sha256": "69701aa2e8bd1764df9f3b75c8af492fb65eb2e72c9e08243ea8660271369632"
+    },
+    "2019-06": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2019/rj/202003/t20200318_1887115.html",
+      "file": "2019-06.html",
+      "captured": "2026-12-19T14:58:01+08:00",
+      "sha256": "c97760a5c9057a717057c4c6739160b2366a6c1599cd7fd4f12ca6def927a274"
+    },
+    "2019-07": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2019/rj/202003/t20200318_1887116.html",
+      "file": "2019-07.html",
+      "captured": "2026-12-19T14:58:01+08:00",
+      "sha256": "d528d99c5488330cf291487fe20fd3921171b751075b42169e73e280ce1f788f"
+    },
+    "2019-08": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2019/rj/202003/t20200318_1887117.html",
+      "file": "2019-08.html",
+      "captured": "2026-12-19T14:58:02+08:00",
+      "sha256": "0f7dccf71c3d658b2124e2229ef2a827af8016a6bf6798611c2635ad88fde5c5"
+    },
+    "2019-09": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2019/rj/202003/t20200318_1887118.html",
+      "file": "2019-09.html",
+      "captured": "2026-12-19T14:58:03+08:00",
+      "sha256": "aeb1feb2481da7844429d76a9e48946b76ff3dd4716479bed46cda5b55afc83e"
+    },
+    "2019-10": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2019/rj/202003/t20200318_1887119.html",
+      "file": "2019-10.html",
+      "captured": "2026-12-19T14:58:03+08:00",
+      "sha256": "90663c8cb4bdf96dea0b719b8cf901f6cb988f7519138cc1f22a5aa14da5a631"
+    },
+    "2019-11": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2019/rj/202003/t20200318_1887120.html",
+      "file": "2019-11.html",
+      "captured": "2026-12-19T14:58:04+08:00",
+      "sha256": "1438420dea733a0f218a6b29f62218788fbd1af57214dea2ac0fba81cfe405ab"
+    },
+    "2019-12": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2019/rj/202003/t20200318_1887121.html",
+      "file": "2019-12.html",
+      "captured": "2026-12-19T14:58:05+08:00",
+      "sha256": "49098d59c5126c904a9548e91b01430638b7cf0b89201ac39c45c7bb24ed6005"
+    },
+    "2020-01/02": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2020/rj/202003/t20200323_2448575.html",
+      "file": "2020-01-02.html",
+      "captured": "2026-12-19T14:58:06+08:00",
+      "sha256": "9ce9c51becf217ce3bbf35150cd735fc615251b418b34bcd90eba951634b07fd"
+    },
+    "2020-03": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2020/rj/202004/t20200422_2448576.html",
+      "file": "2020-03.html",
+      "captured": "2026-12-19T14:58:07+08:00",
+      "sha256": "ca81eb30cf139a29c37f7e1039ae7306d33c959f2ce0e9a2c39f8971b4481e61"
+    },
+    "2020-04": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2020/rj/202005/t20200525_2448577.html",
+      "file": "2020-04.html",
+      "captured": "2026-12-19T14:58:07+08:00",
+      "sha256": "9c304cb27c9a612aeb76532423224f321ac17c12b56e93b6fcbe384effeedbca"
+    },
+    "2020-05": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2020/rj/202006/t20200622_2448578.html",
+      "file": "2020-05.html",
+      "captured": "2026-12-19T14:58:08+08:00",
+      "sha256": "9b0ca9655862e319d916e5516b3b0c3468e562eb2e03d24dfbc3808505425498"
+    },
+    "2020-06": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2020/rj/202007/t20200723_2448579.html",
+      "file": "2020-06.html",
+      "captured": "2026-12-19T14:58:09+08:00",
+      "sha256": "03f11674e3352f725bca6569f73fbc68fda70a6f77b63f01a0b4c3eeb1f1c76e"
+    },
+    "2020-07": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2020/rj/202008/t20200820_2448580.html",
+      "file": "2020-07.html",
+      "captured": "2026-12-19T14:58:09+08:00",
+      "sha256": "37e795c8acee9fad0ab009948acc2e5c54987acdbb1aa86132cb88d7b484de3e"
+    },
+    "2020-08": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2020/rj/202009/t20200921_2448581.html",
+      "file": "2020-08.html",
+      "captured": "2026-12-19T14:58:10+08:00",
+      "sha256": "2a70d4a5987b732fb35903d8e16c962c43c8c65d8b6f9fd4f4034b8ca3cf5808"
+    },
+    "2020-09": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2020/rj/202010/t20201027_2448582.html",
+      "file": "2020-09.html",
+      "captured": "2026-12-19T14:58:11+08:00",
+      "sha256": "e3ab47e17cddc3fde57839bc9ee835fab323190f5d65681760384dbfa65daf38"
+    },
+    "2020-10": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2020/rj/202011/t20201127_2448583.html",
+      "file": "2020-10.html",
+      "captured": "2026-12-19T14:58:11+08:00",
+      "sha256": "a580110cc1220dd8b65214a1cdda558838d8e11b1d77f50e7f6403d685b3a2ff"
+    },
+    "2020-11": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2020/rj/202012/t20201223_2448584.html",
+      "file": "2020-11.html",
+      "captured": "2026-12-19T14:58:12+08:00",
+      "sha256": "3b5c6bbe46cad2c95b20a6c16044a84f2e5eca27d11c5ed1e11e60b8d4201da0"
+    },
+    "2020-12": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2020/rj/202101/t20210122_2448585.html",
+      "file": "2020-12.html",
+      "captured": "2026-12-19T14:58:12+08:00",
+      "sha256": "779beec78acc7990165c65ee3171f12227ae43e91a976b7fe8b67bd9d2c7ba92"
+    },
+    "2021-01/02": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2021/rjlyzh/202108/t20210809_2704114.html",
+      "file": "2021-01-02.html",
+      "captured": "2026-12-19T14:58:14+08:00",
+      "sha256": "bd89218af9a39d9286337ad0fcfc4a4b78db2404a7bb1f60cb31b14fce3a25e9"
+    },
+    "2021-03": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2021/rjlyzh/202108/t20210809_2704115.html",
+      "file": "2021-03.html",
+      "captured": "2026-12-19T14:58:15+08:00",
+      "sha256": "b81ee3f2f8472059bf0b6e1be398127d347df74a27711d61181fd760ecda48d7"
+    },
+    "2021-04": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2021/rjlyzh/202108/t20210809_2704116.html",
+      "file": "2021-04.html",
+      "captured": "2026-12-19T14:58:15+08:00",
+      "sha256": "d6a7ca4a9a15c5ed373d6d9c5581f62341dfb291269d1a819f3b166d58055658"
+    },
+    "2021-05": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2021/rjlyzh/202108/t20210809_2704117.html",
+      "file": "2021-05.html",
+      "captured": "2026-12-19T14:58:16+08:00",
+      "sha256": "d046c58c9c6c3ceef909dc8500cca461b27812907d79c3c4a9c7546ba2566f8e"
+    },
+    "2021-06": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2021/rjlyzh/202108/t20210809_2704118.html",
+      "file": "2021-06.html",
+      "captured": "2026-12-19T14:58:17+08:00",
+      "sha256": "0341fb1eaa59d4307139270c5f80c37e4f47cae9add54e9430f90684b926aae2"
+    },
+    "2021-07": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2021/rjlyzh/202110/t20211029_2704119.html",
+      "file": "2021-07.html",
+      "captured": "2026-12-19T14:58:17+08:00",
+      "sha256": "ba61180e4f869b208c0fdac91542276f82db26d63c670b81a04e9091e667389e"
+    },
+    "2021-08": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2021/rjlyzh/202110/t20211029_2704120.html",
+      "file": "2021-08.html",
+      "captured": "2026-12-19T14:58:18+08:00",
+      "sha256": "0c443fbac0f7b2e04325f12d36969679d3a3a516d063d05c287cb20ddb45cae3"
+    },
+    "2021-09": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2021/rjlyzh/202110/t20211029_2704121.html",
+      "file": "2021-09.html",
+      "captured": "2026-12-19T14:58:19+08:00",
+      "sha256": "d57747b336d288667033f9da39cdec4f5e1a664fb342d1ce75415a02eb01d5c8"
+    },
+    "2021-10": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2021/rjlyzh/202202/t20220209_2704122.html",
+      "file": "2021-10.html",
+      "captured": "2026-12-19T14:58:19+08:00",
+      "sha256": "b695dfde9cf8258ea43679d151aaa3a630d17cd7ba73ac1ba0c55a86f172b6bf"
+    },
+    "2021-11": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2021/rjlyzh/202202/t20220209_2704123.html",
+      "file": "2021-11.html",
+      "captured": "2026-12-19T14:58:20+08:00",
+      "sha256": "5749a766715f1af2875f8338e73a9f9d3cd780d41bdaa9b861da2307496bc938"
+    },
+    "2021-12": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2021/rjlyzh/202202/t20220209_2704124.html",
+      "file": "2021-12.html",
+      "captured": "2026-12-19T14:58:21+08:00",
+      "sha256": "382bd81b31c25137685583d9a2ee4ab08362412f75a135a821612ef67a9e36d6"
+    },
+    "2022-01/02": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2022/rjlyqk/202206/t20220609_2949335.html",
+      "file": "2022-01-02.html",
+      "captured": "2026-12-19T14:58:22+08:00",
+      "sha256": "3a63413dc9f6f661c220d85cb86b49f6e2f4c2e304924d2620d3c6eb37f0bc4e"
+    },
+    "2022-03": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2022/rjlyqk/202206/t20220609_2949336.html",
+      "file": "2022-03.html",
+      "captured": "2026-12-19T14:58:22+08:00",
+      "sha256": "b9d53be56e77c37519c04c6c4c049bb26c90a91d423dbea69e051ce363daa10c"
+    },
+    "2022-04": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2022/rjlyqk/202207/t20220728_2949337.html",
+      "file": "2022-04.html",
+      "captured": "2026-12-19T14:58:23+08:00",
+      "sha256": "56a6d89061d8b67a34f78737f4f5cb803824d661f6b769676c335174014bb3d7"
+    },
+    "2022-05": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2022/rjlyqk/202207/t20220728_2949338.html",
+      "file": "2022-05.html",
+      "captured": "2026-12-19T14:58:24+08:00",
+      "sha256": "7f4f8a43a762cc52c80bd2692c1ca15a494a56e8e563e25443754abf25ed4709"
+    },
+    "2022-06": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2022/rjlyqk/202207/t20220728_2949339.html",
+      "file": "2022-06.html",
+      "captured": "2026-12-19T14:58:24+08:00",
+      "sha256": "c4bfe595c8b8fcbd60c8fedafa4106a9b439e566d5f15311d22cb4768712fe4e"
+    },
+    "2022-07": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2022/rjlyqk/202211/t20221107_2949340.html",
+      "file": "2022-07.html",
+      "captured": "2026-12-19T14:58:25+08:00",
+      "sha256": "4136d0f18cdddc38276445d7c5b94f6f0b58be9ad8ffe33e92baceda2fb59c89"
+    },
+    "2022-08": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2022/rjlyqk/202211/t20221107_2949341.html",
+      "file": "2022-08.html",
+      "captured": "2026-12-19T14:58:26+08:00",
+      "sha256": "b16e45b8689d92bbffdf040fd7a896c6f67e594d36f55b5bdcf0594341d584e5"
+    },
+    "2022-09": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2022/rjlyqk/202211/t20221107_2949342.html",
+      "file": "2022-09.html",
+      "captured": "2026-12-19T14:58:26+08:00",
+      "sha256": "9f5f4e7f6a02ec7b113d8993377f867106f8791d767a2c7c9a7c90b5c85281e1"
+    },
+    "2022-10": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2022/rjlyqk/202302/t20230210_2949343.html",
+      "file": "2022-10.html",
+      "captured": "2026-12-19T14:58:27+08:00",
+      "sha256": "f52b74876c93269f9c2b3953af853f5bfcb8b307193cad6f535f737b73ea97bd"
+    },
+    "2022-11": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2022/rjlyqk/202302/t20230210_2949344.html",
+      "file": "2022-11.html",
+      "captured": "2026-12-19T14:58:28+08:00",
+      "sha256": "24cf67f0d89add13697d492ad47e7f88f3a6efdbcc258ef10affa39abff8922d"
+    },
+    "2022-12": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2022/rjlyqk/202302/t20230210_2949345.html",
+      "file": "2022-12.html",
+      "captured": "2026-12-19T14:58:28+08:00",
+      "sha256": "3373b453818f154f418fabda38ff1a1a5d48e172107e7f12ef7af0cdb95c1389"
+    },
+    "2023-01/02": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2023/rjlyqk/202304/t20230404_3611381.html",
+      "file": "2023-01-02.html",
+      "captured": "2026-12-19T14:58:30+08:00",
+      "sha256": "85d004f09b1e82e80df9eddd1c2e9d147b68fad1544a937a7074e27c1d8caebd"
+    },
+    "2023-03": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2023/rjlyqk/202305/t20230508_3611382.html",
+      "file": "2023-03.html",
+      "captured": "2026-12-19T14:58:30+08:00",
+      "sha256": "59f1b515cd0e1309a22c563dcde3cd3a63a690e10921996ff1e1fe2e60df63c1"
+    },
+    "2023-04": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2023/rjlyqk/202306/t20230606_3611383.html",
+      "file": "2023-04.html",
+      "captured": "2026-12-19T14:58:31+08:00",
+      "sha256": "5aa99782d4d12ccf8aa1b76abed882d8e5fa0f763c95f55a0f7fb99838381d93"
+    },
+    "2023-05": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2023/rjlyqk/202307/t20230705_3611384.html",
+      "file": "2023-05.html",
+      "captured": "2026-12-19T14:58:32+08:00",
+      "sha256": "1c4f66d59bf2c3fc2c81454c71158fdc0583545f2b2f930d1dcc71d80e220c26"
+    },
+    "2023-06": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2023/rjlyqk/202307/t20230728_3611385.html",
+      "file": "2023-06.html",
+      "captured": "2026-12-19T14:58:32+08:00",
+      "sha256": "1fe5d2ffc390f03de27c39d92ffe2dc76c0b1b33e39ec2d162db487eb63c4b3f"
+    },
+    "2023-07": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2023/rjlyqk/202308/t20230821_3611386.html",
+      "file": "2023-07.html",
+      "captured": "2026-12-19T14:58:33+08:00",
+      "sha256": "c34677968dfbfeacc0e956d6f46ded0ab25a97d604365e59e3ede18c46da21be"
+    },
+    "2023-08": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2023/rjlyqk/202309/t20230918_3611387.html",
+      "file": "2023-08.html",
+      "captured": "2026-12-19T14:58:34+08:00",
+      "sha256": "a24e31546d6915abe5dca07873d35d96b752f7708362b230faf1e4d748a32cff"
+    },
+    "2023-09": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2023/rjlyqk/202310/t20231026_3611388.html",
+      "file": "2023-09.html",
+      "captured": "2026-12-19T14:58:34+08:00",
+      "sha256": "decb27c5f700a44ff5637d3ab7784d9340511f93e8028cec24fabea72ac8d7d9"
+    },
+    "2023-10": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2023/rjlyqk/202311/t20231117_3611389.html",
+      "file": "2023-10.html",
+      "captured": "2026-12-19T14:58:35+08:00",
+      "sha256": "ecfad80472dd6da1a08a2e87aef08ae8713147cb27cbf08b7c40c17f0844bd2d"
+    },
+    "2023-11": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2023/rjlyqk/202312/t20231222_3611390.html",
+      "file": "2023-11.html",
+      "captured": "2026-12-19T14:58:35+08:00",
+      "sha256": "cd6d589a532d7aee4882feb81e2f05974c29ceaaace6ed63cb7fb9bcf5f9be76"
+    },
+    "2023-12": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2023/rjlyqk/202401/t20240123_3611391.html",
+      "file": "2023-12.html",
+      "captured": "2026-12-19T14:58:36+08:00",
+      "sha256": "a20c6f84b41a118f7f2e8db4629bd00740aa22b0177854f740d47b26500cd4db"
+    },
+    "2024-01/02": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2024/rjlyqk/202304/t20230404_4055484.html",
+      "file": "2024-01-02.html",
+      "captured": "2026-12-19T14:58:38+08:00",
+      "sha256": "ce2f357e20caac342a5cb34a3eb2d62f4292503247769a36d89e898b98c02e1f"
+    },
+    "2024-03": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2024/rjlyqk/202305/t20230508_4055485.html",
+      "file": "2024-03.html",
+      "captured": "2026-12-19T14:58:38+08:00",
+      "sha256": "f549c50072a9dfdf50f471feecedca50cda4452edae27cb2b3fdf41b28e419d3"
+    },
+    "2024-04": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2024/rjlyqk/202306/t20230606_4055486.html",
+      "file": "2024-04.html",
+      "captured": "2026-12-19T14:58:39+08:00",
+      "sha256": "cabdaba0c2938c58f1a03ff81e98dfd4da0895e53b5801fce19a84c523a25ecf"
+    },
+    "2024-05": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2024/rjlyqk/202307/t20230705_4055487.html",
+      "file": "2024-05.html",
+      "captured": "2026-12-19T14:58:40+08:00",
+      "sha256": "3040069b804a819425c9a7238f8593f34dcf3c69d4e4ee8cc74753aa2da90b53"
+    },
+    "2024-06": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2024/rjlyqk/202307/t20230728_4055488.html",
+      "file": "2024-06.html",
+      "captured": "2026-12-19T14:58:40+08:00",
+      "sha256": "19dc3ab2d3703005f0ec4bfc5ebc6726107b605469be7df442b79c84da56b643"
+    },
+    "2024-07": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2024/rjlyqk/202408/t20240820_4055489.html",
+      "file": "2024-07.html",
+      "captured": "2026-12-19T14:58:41+08:00",
+      "sha256": "6f6db0e3f258065140cbeb655c35b45d0a4209d8081265e0a583b3c208618ac4"
+    },
+    "2024-08": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2024/rjlyqk/202409/t20240925_4055490.html",
+      "file": "2024-08.html",
+      "captured": "2026-12-19T14:58:42+08:00",
+      "sha256": "038e3ca283032e017ec2ac2a268272e9970be64a57e471f5666c2010382ae1d9"
+    },
+    "2024-09": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2024/rjlyqk/202410/t20241030_4055491.html",
+      "file": "2024-09.html",
+      "captured": "2026-12-19T14:58:42+08:00",
+      "sha256": "4d92bafd378b81973888780528cf2a15fb4f344efc082abd73491c9a293069a8"
+    },
+    "2024-10": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2024/rjlyqk/202411/t20241112_4055492.html",
+      "file": "2024-10.html",
+      "captured": "2026-12-19T14:58:43+08:00",
+      "sha256": "197d4523ed2083f795259959a94514d7e52bdcdd76098f4de082c72228f76ae0"
+    },
+    "2024-11": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2024/rjlyqk/202412/t20241225_4055493.html",
+      "file": "2024-11.html",
+      "captured": "2026-12-19T14:58:44+08:00",
+      "sha256": "345a1d8e21ea1ab4d6837a06bae581c21ce53536452e449db0d9bb863bf6bec6"
+    },
+    "2024-12": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2024/rjlyqk/202501/t20250108_4055494.html",
+      "file": "2024-12.html",
+      "captured": "2026-12-19T14:58:44+08:00",
+      "sha256": "49c563b1b14392215ebe1c9f75e8f3fb6c249633075b7faa54cf1fdee5fb644b"
+    },
+    "2025-01": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2025/rjlyqk/202304/t20230404_4641709.html",
+      "file": "2025-01.html",
+      "captured": "2026-12-19T14:58:46+08:00",
+      "sha256": "874437d68e504466797d29db3bd6c3bf8fff2c6c7cb81415a226d606a4a741ff"
+    },
+    "2025-02": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2025/rjlyqk/202305/t20230508_4641710.html",
+      "file": "2025-02.html",
+      "captured": "2026-12-19T14:58:47+08:00",
+      "sha256": "111a227b45dbd3f14dfcac7c31926574dd6c2ba9a5978c661ce4e5d2297a7088"
+    },
+    "2025-03": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2025/rjlyqk/202306/t20230606_4641711.html",
+      "file": "2025-03.html",
+      "captured": "2026-12-19T14:58:48+08:00",
+      "sha256": "986cee9e5b765aadfaa20fc61f68d194bb36f7814ff3029c2d326745d165aadf"
+    },
+    "2025-04": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2025/rjlyqk/202307/t20230705_4641712.html",
+      "file": "2025-04.html",
+      "captured": "2026-12-19T14:58:49+08:00",
+      "sha256": "a3c8cdb7122c0af0093b4510447f44589605b2c8ffdcc5b2668308394ad8c33d"
+    },
+    "2025-05": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2025/rjlyqk/202307/t20230728_4641713.html",
+      "file": "2025-05.html",
+      "captured": "2026-12-19T14:58:49+08:00",
+      "sha256": "d8452e46178c2514ee8e103e51b0f059178d348880664c5873771870c89b4780"
+    },
+    "2025-06": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2025/rjlyqk/202408/t20240820_4641714.html",
+      "file": "2025-06.html",
+      "captured": "2026-12-19T14:58:50+08:00",
+      "sha256": "8b83671bb2042c8d9466595d8dda519e7290ff60675bb23f309998d1e6da8b7f"
+    },
+    "2025-07": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2025/rjlyqk/202409/t20240925_4641715.html",
+      "file": "2025-07.html",
+      "captured": "2026-12-19T14:58:51+08:00",
+      "sha256": "e25746d2b99f1b0304760862ede7be84637ae5166cf40c29dcb0ab353048cced"
+    },
+    "2025-08": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2025/rjlyqk/202410/t20241030_4641716.html",
+      "file": "2025-08.html",
+      "captured": "2026-12-19T14:58:51+08:00",
+      "sha256": "94d6339d35ec035908d034af02a8d36ee0b66f46d31e72d8ee1d52c9bc1df52f"
+    },
+    "2025-09": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2025/rjlyqk/202411/t20241112_4641717.html",
+      "file": "2025-09.html",
+      "captured": "2026-12-19T14:58:52+08:00",
+      "sha256": "ea3396df8e2332424c26b41d6d392e40d05cac2fd1d9a88953453ee2fe511c1a"
+    },
+    "2025-10": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2025/rjlyqk/202412/t20241225_4641718.html",
+      "file": "2025-10.html",
+      "captured": "2026-12-19T14:58:52+08:00",
+      "sha256": "3c2049feb336ac98f686c45c21024fda4c20982492763b568f784aac41c5421f"
+    },
+    "2025-11": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2025/rjlyqk/202501/t20250108_4641719.html",
+      "file": "2025-11.html",
+      "captured": "2026-12-19T14:58:53+08:00",
+      "sha256": "79f1c5746918836a70be692f799ea37780259e274e1caa771e5dc617aa2e18d3"
+    },
+    "2025-12": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/history/2025/rjlyqk/202501/t20250123_4641720.html",
+      "file": "2025-12.html",
+      "captured": "2026-12-19T14:58:54+08:00",
+      "sha256": "bae19c2d88ad3da19c8d8ecab55e2d4daf4e87dfc5ffe6af069b58e795a10794"
+    },
+    "2026-01": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/rj/202304/t20230404_2974754.html",
+      "file": "2026-01.html",
+      "captured": "2026-12-19T14:58:54+08:00",
+      "sha256": "04c8ea474c9c424ae2c032fa224da46941a834ec5c0fd0e7d64801ccad06d472"
+    },
+    "2026-02": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/rj/202305/t20230508_3089489.html",
+      "file": "2026-02.html",
+      "captured": "2026-12-19T14:58:55+08:00",
+      "sha256": "f8d778f8454fdfe3b8cc4a1f4b85691a0d445466832d1a92d39e3fa5e65f2cc7"
+    },
+    "2026-03": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/rj/202306/t20230606_3124069.html",
+      "file": "2026-03.html",
+      "captured": "2026-12-19T14:58:56+08:00",
+      "sha256": "22525a09f88f0d96252f8028b353f54b9a92b1dec103e5a0eaa48639ae295019"
+    },
+    "2026-04": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/rj/202307/t20230705_3155743.html",
+      "file": "2026-04.html",
+      "captured": "2026-12-19T14:58:56+08:00",
+      "sha256": "d4a0713d6170984b33584c092fa2785568845adf52be0d188bc818082c028fe1"
+    },
+    "2026-05": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/rj/202307/t20230728_3209896.html",
+      "file": "2026-05.html",
+      "captured": "2026-12-19T14:58:57+08:00",
+      "sha256": "c0f7e9680c8b82645588a5d26407819ae838530d9fdd7195e82f9741b86327e2"
+    },
+    "2026-06": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/rj/202408/t20240820_3777683.html",
+      "file": "2026-06.html",
+      "captured": "2026-12-19T14:58:58+08:00",
+      "sha256": "4433260d0a4af5ff43ba3b742c20ba78e588aac3ceb2ebb7c803e97fdbda8b47"
+    },
+    "2026-07": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/rj/202409/t20240925_3906554.html",
+      "file": "2026-07.html",
+      "captured": "2026-12-19T14:58:58+08:00",
+      "sha256": "95517b8f87be9f07964bdfb528aa3e8379d7b34c9688ea221bdc6693021b162e"
+    },
+    "2026-08": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/rj/202410/t20241030_3931478.html",
+      "file": "2026-08.html",
+      "captured": "2026-12-19T14:58:59+08:00",
+      "sha256": "efad3a9c1953043dbc7abfa9aaf97cfc70f0499c0f5e8054a3d2463b61e39c86"
+    },
+    "2026-09": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/rj/202411/t20241112_3939323.html",
+      "file": "2026-09.html",
+      "captured": "2026-12-19T14:59:00+08:00",
+      "sha256": "162fbe0572377cd4e81a801d01f9c97db9d1a582aeb3dd99914888a2202ee032"
+    },
+    "2026-10": {
+      "url": "https://whlyj.beijing.gov.cn/zwgk/zxgs/tjxx/rj/202412/t20241225_3973276.html",
+      "file": "2026-10.html",
+      "captured": "2026-12-19T14:59:00+08:00",
+      "sha256": "899d94e49057a21b0118ed4eb0a4e8d3e258410f24e1ecc02691b82d23ce4ac9"
+    }
+  }
+}
