@@ -2,7 +2,7 @@
 
 **范淼 · 数据新闻作品**
 
-[阅读交互报道](https://master-yushiyong.github.io/beijing-inbound-tourism/)　[查看作品说明（PDF）](docs/methods.pdf)
+[阅读交互报道](https://master-fanmiao.github.io/beijing-inbound-tourism/)　[查看作品说明（PDF）](docs/methods.pdf)
 
 2015 年至 2024 年间，美国九次位列北京单列外国客源国年度首位。2025 年，俄罗斯以 50.49 万人次超过美国。2026 年前十个月，来自俄罗斯的客流同比增加 49.02 万人次，占北京市入境游客净增量的 33.6%。
 
